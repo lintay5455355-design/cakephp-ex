@@ -31,6 +31,10 @@
  * ...and connect the rest of 'Pages' controller's URLs.
  */
 	Router::connect('/pages/*', array('controller' => 'pages', 'action' => 'display'));
+/**
+ * Connect the Grok controller
+ */
+	Router::connect('/grok', array('controller' => 'grok', 'action' => 'index'));
 
 /**
  * Load all plugin routes. See the CakePlugin documentation on
