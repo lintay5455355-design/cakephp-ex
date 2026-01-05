@@ -1,6 +1,7 @@
 # User specific & automatically generated files #
 #################################################
 /lib/Cake/Console/Templates/skel/tmp/
+/app/tmp/
 /plugins
 /vendor
 /build
